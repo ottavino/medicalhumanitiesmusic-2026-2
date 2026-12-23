@@ -28,6 +28,9 @@ What I found most interesting about the film was that Gabriel usually had diffic
 
 I think The Music Never Stopped is closer to a quest narrative, although it also includes elements of restitution and chaos. At first, Henry tries to help Gabriel return to his old self, which reminds me of a restitution narrative. The family also experiences confusion because of Gabriel's sudden memory loss, which shows elements of chaos. However, when Gabriel listens to The Beatles and starts talking about their music, I felt that music helps him and his father become closer again. Even though Gabriel cannot completely return to his previous life, he finds a new way to communicate with his father through music, which is why I think this story is closer to a quest narrative.
 
+<img src="./jo-minseong.png" alt="A father is playing the guitar while his son listens to music through headphones, and the two are smiling at each other. Sheet music and musical notes connect the two, while a glowing brain is depicted in the upper right corner. This image represents how music can stimulate memory and help maintain the bond between family members." style="width100%;" />
+
+
 ## My Funeral Music 
 
 The song I would like to play at my funeral is [You'll Never Walk Alone](https://youtu.be/OV5_LQArLa0?si=PNSB723qNVoEnLyW), performed by Gerry & The Pacemakers, a famous rock band from Liverpool, England. This song carries a message of comfort and hope, reminding us that we are never alone during difficult times and that we can keep moving forward even when storms come our way. I chose this song because I hope that the people who have been part of my life will comfort one another and continue living their lives rather than being left with only sadness. I would especially like my family, friends, and everyone I have met throughout my life to hear this song.
